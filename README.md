@@ -65,9 +65,29 @@ cd RumbleMechs
 
 If it won't start, make it runnable first: `chmod +x RumbleMechsLauncher game/RumbleMechs`
 
+**Mac** (Apple silicon, M1 or later): **[RumbleMechs-osx-arm64.tar.gz](https://github.com/SyntaxWarrior/RumbleMechs/releases/latest/download/RumbleMechs-osx-arm64.tar.gz)**
+
+Open Terminal in the folder you downloaded it to:
+
+```bash
+tar -xzf RumbleMechs-osx-arm64.tar.gz
+xattr -dr com.apple.quarantine RumbleMechs
+cd RumbleMechs
+./RumbleMechsLauncher
+```
+
+macOS blocks programs from developers it doesn't know, and the game isn't signed. The `xattr` line allows it, and is only
+needed the first time.
+
 Nothing else needs installing. Type the name you want to play under in the box above the server list (click it or
 press Tab); it is kept for the next time, in `settings.yaml` in the `game` folder. All builds are on the
 [releases page](https://github.com/SyntaxWarrior/RumbleMechs/releases).
+
+## Error reports
+
+If the game or the launcher crashes or runs into an error, it sends a report so that it can be fixed: what went wrong and where in the
+game, the version, your operating system and graphics card, and a random number that tells reports from the same computer apart. Names,
+file paths and IP addresses are not included in the report.
 
 ## License
 
